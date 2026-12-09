@@ -9,6 +9,8 @@
   ],
   "includes": [
     "/content/saharan/frescopaform/",
+     "/content/forms/af/",
+    "/content/dam/formsanddocuments/",
     "/content/dam/saharan/frescopaform/"
   ]
 }
